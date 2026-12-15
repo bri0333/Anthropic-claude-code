@@ -1,8 +1,14 @@
 # Trading Journal
 
-Broker: Coinbase · Starting capital: $25–$50 · Risk per trade: ~1% of account
+Broker: Coinbase · **Paper trading 2026-12-16 → 2026-12-29** · Paper account: $250 · Risk per trade: ~1% (about $2.50)
 
 One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day review.
+
+## Paper trade log
+
+| # | Opened | Ticker | Direction | Label | Entry | Stop | Target 1 | Target 2 | Size ($) | Closed | Exit | Fees ($) | Result after fees ($) | Paper balance ($) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| — | start | — | — | — | — | — | — | — | — | — | — | — | — | 250.00 |
 
 ## Entry template
 

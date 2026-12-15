@@ -3,6 +3,10 @@
     "robinhood-trading": {
       "type": "http",
       "url": "https://agent.robinhood.com/mcp/trading"
+    },
+    "coinbase": {
+      "type": "http",
+      "url": "https://agents.coinbase.com/mcp"
     }
   }
 }

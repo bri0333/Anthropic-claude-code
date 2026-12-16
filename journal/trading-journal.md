@@ -9,6 +9,7 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 | # | Opened | Ticker | Direction | Label | Entry | Stop | Target 1 | Target 2 | Size ($) | Closed | Exit | Fees ($) | Result after fees ($) | Paper balance ($) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | — | start | — | — | — | — | — | — | — | — | — | — | — | — | 250.00 |
+| 1 | PENDING 12-16 1:07 PM (limit buy, not filled) | VVV-USD | Long | MODERATE | 24.30 limit | 23.55 | 25.60 (half) | 27.15 (half) | 61.00 | — | — | — | — | 250.00 |
 
 ## Entry template
 

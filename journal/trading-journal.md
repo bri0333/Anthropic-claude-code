@@ -30,10 +30,29 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 
 <!-- New entries go below this line, newest first. -->
 
-### 2026-12-17 (Thu) — Note at 7:07 AM
+### 2026-12-17 (Thu) — Paper trading day 2
 
-- **VVV paper order #1 cancelled, never filled.** VVV's lowest trade after the order was $24.3248, 2.5 cents above the $24.30 limit. It then rallied to $26.715 overnight, past Target 1 ($25.60). Had it filled, the first half would have gained about 5%. Per the rules, no fill is recorded because the market never traded at $24.30.
-- **Lesson:** A limit placed exactly at a level can miss by cents. Next time, consider a small entry zone (for example $24.30–$24.40) and recalculate the risk for the top of the zone.
+- **Account value (start → end):** $250.00 → $250.00 (no fills)
+- **Market conditions:** Strong rebound. BTC went from about $43,700 Wednesday afternoon to $46,108 (+5.4% in 24h). ETH went from $1,302.68 (Wed low) to $1,491.72 (+10.4%). Almost every coin was up. The 7:30 AM stock-open spike (BTC $46,250, ETH $1,492) faded within 45 minutes, then the market pushed higher again around 10 AM. By afternoon the leaders were pinned under resistance (ETH $1,496–$1,510, ENA at its one-month high of $0.118–$0.1194). No news is available from Coinbase.
+- **Opportunities identified:** 5
+  - VVV order #1 (from Wed): cancelled at 7:07 AM, never filled. Missed by $0.025; price then reached $26.715, past Target 1.
+  - ETH order #2 (9 AM, MODERATE): limit zone $1,436–$1,442. Never filled (low $1,463.22). ETH reached $1,506.60, past Target 1. Cancelled at 11 AM.
+  - ETH shallow pullback (1 PM): WEAK, about 0.7:1 after fees because resistance was only 1.5% overhead.
+  - ENA (1 PM): WEAK, sitting at its one-month high.
+  - LINK (1 PM): NO TRADE, no clear target.
+- **Best potential setup:** ETH order #2. Clean breakout, good volume, targets based on daily resistance. It just didn't pull back far enough.
+- **Setups that should have been avoided:** Chasing the 7:30 AM open spike, which faded about 2% within 45 minutes. Meme and thin coins (FARTCOIN, NMR, LIGHTER).
+- **Trades taken:** none.
+- **Did I follow my rules?** Yes. No chasing, defined risk, fee checks, real fills only.
+- **Lessons learned:**
+  1. Two for two, my pullback orders missed in a strong trend, and both trades would have reached Target 1 (about +4% to +5%). In strong trends, deep pullbacks often don't come.
+  2. The first 15–30 minutes after the stock open are unreliable: spikes often fade.
+  3. Strong days give the best entries early. By afternoon, the leaders are often under resistance with no room left after fees.
+  4. Entry zones work better than exact limit prices (VVV missed by 2.5 cents).
+- **Improvements for next session:**
+  1. Match the entry to the trend. In strong uptrends, use shallow zones near the 15m/1h 20-period average. In choppy or falling markets, use deeper zones at major support.
+  2. Do the main setup work at the 7:00 and 9:00 AM scans, when there's still room to targets.
+  3. Keep requiring at least 1.5:1 reward-to-risk after fees.
 
 ---
 

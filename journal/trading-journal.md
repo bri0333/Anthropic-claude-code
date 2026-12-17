@@ -9,7 +9,7 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 | # | Opened | Ticker | Direction | Label | Entry | Stop | Target 1 | Target 2 | Size ($) | Closed | Exit | Fees ($) | Result after fees ($) | Paper balance ($) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | — | start | — | — | — | — | — | — | — | — | — | — | — | — | 250.00 |
-| 1 | PENDING since 12-16 1:07 PM (limit buy; low so far 24.37, not filled) | VVV-USD | Long | MODERATE | 24.30 limit | 23.55 | 25.60 (half) | 27.15 (half) | 61.00 | — | — | — | — | 250.00 |
+| 1 | 12-16 1:07 PM limit order — **CANCELLED 12-17 7:07 AM, never filled** (lowest trade $24.3248 at 2:15 PM 12-16, 2.5¢ above the limit) | VVV-USD | Long | MODERATE | 24.30 limit | 23.55 | 25.60 (half) | 27.15 (half) | 61.00 | — | — | 0.00 | 0.00 | 250.00 |
 
 ## Entry template
 
@@ -28,6 +28,13 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 ---
 
 <!-- New entries go below this line, newest first. -->
+
+### 2026-12-17 (Thu) — Note at 7:07 AM
+
+- **VVV paper order #1 cancelled, never filled.** VVV's lowest trade after the order was $24.3248, 2.5 cents above the $24.30 limit. It then rallied to $26.715 overnight, past Target 1 ($25.60). Had it filled, the first half would have gained about 5%. Per the rules, no fill is recorded because the market never traded at $24.30.
+- **Lesson:** A limit placed exactly at a level can miss by cents. Next time, consider a small entry zone (for example $24.30–$24.40) and recalculate the risk for the top of the zone.
+
+---
 
 ### 2026-12-16 (Wed) — Paper trading day 1
 

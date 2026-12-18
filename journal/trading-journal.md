@@ -11,7 +11,7 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 | — | start | — | — | — | — | — | — | — | — | — | — | — | — | 250.00 |
 | 1 | 12-16 1:07 PM limit order — **CANCELLED 12-17 7:07 AM, never filled** (lowest trade $24.3248 at 2:15 PM 12-16, 2.5¢ above the limit) | VVV-USD | Long | MODERATE | 24.30 limit | 23.55 | 25.60 (half) | 27.15 (half) | 61.00 | — | — | 0.00 | 0.00 | 250.00 |
 | 2 | 12-17 9:07 AM limit zone — **CANCELLED 12-17 11:07 AM, never filled** (lowest trade $1,463.22; ETH ran to $1,506.60, past Target 1) | ETH-USD | Long | MODERATE | 1,436–1,442 | 1,418 | 1,505 (half) | 1,538 (half) | 94.00 | — | — | 0.00 | 0.00 | 250.00 |
-| 3 | PENDING since 12-18 7:34 AM (limit buy zone $26.20–$26.35; fills if VVV trades ≤ $26.35, recorded at $26.35) | VVV-USD | Long | MODERATE | 26.20–26.35 | 25.60 | 27.65 (half) | 29.20 (half) | 65.00 | — | — | — | — | 250.00 |
+| 3 | 12-18 7:34 AM limit zone — **CANCELLED 12-18 8:34 AM, never filled** (VVV hit Target 1 zone: high $27.887 at 7:45 AM; lowest trade after order $27.03) | VVV-USD | Long | MODERATE | 26.20–26.35 | 25.60 | 27.65 (half) | 29.20 (half) | 65.00 | — | — | 0.00 | 0.00 | 250.00 |
 
 ## Entry template
 

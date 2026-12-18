@@ -31,6 +31,39 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 
 <!-- New entries go below this line, newest first. -->
 
+### 2026-12-18 (Fri) — Paper trading day 3
+
+- **Account value (start → end):** $250.00 → $250.00 (no fills). Real Coinbase balance: $0 (nothing deposited, as planned). Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.
+- **Market conditions:** Mixed, then quiet.
+  - Overnight, the market gave back about 62% of Thursday's rally (BTC $43,984 at 7 AM).
+  - It rallied into the stock open (BTC about $45,000–$45,700).
+  - In the afternoon it moved sideways on thin volume.
+  - Close of review: BTC $45,520 (−1.3% in 24h), ETH $1,494.51 (+0.2%), VVV $27.54 (+3.5%), AERO $0.3641 (+0.9%), SOL $57.14 (−1.6%).
+  - ETH was rejected at $1,508–$1,510 three times.
+  - VVV broke above $27.70 at 9:30 AM on about twice normal volume, reached $28.60, and then fell back below $27.70.
+  - No news is available from Coinbase.
+- **Opportunities identified:** 4
+  - VVV order #3 (7:34 AM, MODERATE): limit zone $26.20–$26.35. Never filled. VVV reached $27.887 at 7:45 AM, past Target 1, so the order was cancelled at 8:34 AM.
+  - ETH (9 AM to 1 PM): NO TRADE. Pinned under $1,510 with RSI about 68, and no pullback.
+  - AERO (9 AM to 1 PM): NO TRADE. Under the Wednesday high of $0.3669.
+  - VVV at 1 PM: WEAK. About 1.5:1 after fees, but the breakout had failed, the 29¢ stop was smaller than normal hourly noise, volume was thin, and it would have been held over the weekend.
+- **Best potential setup:** the VVV breakout above $27.70 at 9:30 AM on strong volume. Breakout entries aren't part of my current rules (pullbacks only), and the breakout failed by midday anyway. Buying it would have meant a likely stop-out.
+- **Setups that should have been avoided:** Chasing the VVV breakout at $28+ (it gave back about $1.30). Buying ETH under $1,510 resistance. Any Friday-afternoon entry on thin volume held into the weekend.
+- **Trades taken:** none.
+- **Did I follow my rules?** Yes. Cancelled #3 when Target 1 was hit before fill, used the 1.5:1 after-fee minimum (rejected VVV setups at 1.3:1 and 1.45:1), didn't chase, recorded real prices only.
+- **Lessons learned:**
+  1. Three for three, my pullback orders didn't fill, and each time price reached Target 1 without me. My entry zones are still too deep for the trend I'm trading in. Order #3 was placed below the 1h 20 EMA even though the trend was strong.
+  2. A breakout on big volume can still fail when it runs straight into a higher-timeframe level (VVV's November high). Waiting for a daily close above the level avoided a losing trade.
+  3. Friday afternoons are thin. Most of the day's useful movement happened between 7:00 and 10:00 AM.
+  4. Three days of tracking show both edges: the cancel rule saved about $2.50 on ETH (counterfactual from 12-17), and the deep zones cost three Target-1 wins (about +4% to +5% each). Overall, the strategy is too conservative to trade at all right now.
+- **Improvements for next session (Mon 12-21):**
+  1. Actually apply day 2's lesson: in a strong uptrend, put the zone at the 15m/1h 20-period average, not at deeper support. Check the zone against that average before logging the order.
+  2. Still undecided (the user's call): whether to add breakout-with-volume entries. Until then, pullback entries only.
+  3. Before Monday's 7 AM scan, check weekend candles for VVV: did it hold $27.20 and close a day above $27.70? Also check ETH: did it get an hourly close above $1,510?
+  4. No scheduled scans on Saturday or Sunday (weekdays only). Crypto trades all weekend, so Monday's first scan starts with a weekend recap.
+
+---
+
 ### 2026-12-17 (Thu) — Paper trading day 2
 
 - **Account value (start → end):** $250.00 → $250.00 (no fills)

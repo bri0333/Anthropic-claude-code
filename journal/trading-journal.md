@@ -52,12 +52,12 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 - **Trades taken:** none.
 - **Did I follow my rules?** Yes. Cancelled #3 when Target 1 was hit before fill, used the 1.5:1 after-fee minimum (rejected VVV setups at 1.3:1 and 1.45:1), didn't chase, recorded real prices only.
 - **Lessons learned:**
-  1. Three for three, my pullback orders didn't fill, and each time price reached Target 1 without me. My entry zones are still too deep for the trend I'm trading in. Order #3 was placed below the 1h 20 EMA even though the trend was strong.
+  1. Three for three, my pullback orders didn't fill, and each time price reached Target 1 without me. Order #3's zone was at or just under the 1h 20 EMA (about $26.35–$26.44 at the time), but VVV never came back down to it. In a strong move, even the 1h average can be too deep. The 15m average (or a breakout retest) may be the realistic entry.
   2. A breakout on big volume can still fail when it runs straight into a higher-timeframe level (VVV's November high). Waiting for a daily close above the level avoided a losing trade.
   3. Friday afternoons are thin. Most of the day's useful movement happened between 7:00 and 10:00 AM.
   4. Three days of tracking show both edges: the cancel rule saved about $2.50 on ETH (counterfactual from 12-17), and the deep zones cost three Target-1 wins (about +4% to +5% each). Overall, the strategy is too conservative to trade at all right now.
 - **Improvements for next session (Mon 12-21):**
-  1. Actually apply day 2's lesson: in a strong uptrend, put the zone at the 15m/1h 20-period average, not at deeper support. Check the zone against that average before logging the order.
+  1. Actually apply day 2's lesson: in a strong uptrend, put the zone at the 15m 20-period average. Use the 1h average only when the trend is more moderate. Check the zone against that average before logging the order.
   2. Still undecided (the user's call): whether to add breakout-with-volume entries. Until then, pullback entries only.
   3. Before Monday's 7 AM scan, check weekend candles for VVV: did it hold $27.20 and close a day above $27.70? Also check ETH: did it get an hourly close above $1,510?
   4. No scheduled scans on Saturday or Sunday (weekdays only). Crypto trades all weekend, so Monday's first scan starts with a weekend recap.

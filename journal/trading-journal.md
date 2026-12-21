@@ -32,6 +32,45 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 
 <!-- New entries go below this line, newest first. -->
 
+### 2026-12-21 (Mon) — Paper trading day 4
+
+- **Account value (start → end):** $250.00 → **$247.50** (−$2.50, −1.0%). Real Coinbase balance: $0 in both USD and USDC (nothing deposited). Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.
+- **Market conditions:** The weekend rallied, then Monday sold off.
+  - Saturday/Sunday highs: BTC $47,437, ETH $1,588.60, VVV $32.71, AERO $0.4315.
+  - Selling began late Sunday night and kept going all Monday. Close of review: BTC $44,880 (−3.8% in 24h), ETH $1,476.21 (−4.6%), VVV $29.59 (−7.5%), HYPE $64.91 (−3.7%), AERO $0.3860 (−6.4%), SOL $57.23 (−4.8%).
+  - BTC made its low of $44,605 at 7:30–7:45 AM, then moved sideways on thin volume.
+  - ONDO fell about 19–24% (unusual activity; no news available).
+  - HYPE held up in the morning, then broke below its 3-day range ($65.46) around 11 AM.
+  - No news is available from Coinbase.
+- **Weekend watch conditions (from Friday):** Both triggered and both would have worked:
+  - VVV: Friday daily close $28.21 > $27.70, dip to $27.67 Saturday, $29.20 target hit Saturday afternoon.
+  - ETH: hourly close above $1,510 Friday evening, retest held at $1,513, then a run to $1,588.
+  - Neither was logged as a paper order, so neither counts.
+- **Opportunities identified:** 5
+  - VVV order #4 (7:07 AM, MODERATE): filled and stopped out (see below).
+  - ETH (7 AM): NO TRADE, about 1.2:1 after fees.
+  - ONDO (7:30 AM): NO TRADE, falling knife.
+  - HYPE (9 AM): NO TRADE, range trade only 1.2:1. It broke down at 11 AM.
+  - VVV re-entry (1 PM): NO TRADE, would have been chasing / revenge trading.
+- **Best potential setup:** none qualified after 7 AM. In hindsight, the best decision of the day was not trading again after the loss.
+- **Setups that should have been avoided:** VVV #4 itself. It was a dip-buy placed while BTC and ETH were in 1h downtrends. I flagged the falling market as the main risk and still logged it as MODERATE.
+- **Trades taken:**
+  - #4 VVV long: filled $29.40 at 8:31 AM, stopped at $28.95 at 8:34 AM.
+  - 3.37 VVV: −$1.52 on price, −$0.98 fees, **−$2.50 net**. Exactly the planned 1% risk.
+  - VVV fell to $28.10 after the stop (the stop saved about $2.70 more), then recovered to about $29.59 by afternoon.
+- **Did I follow my rules?** Yes on execution: the stop was honored, no averaging down, no moving the stop, no revenge re-entry, the fill was recorded at the worse end of the zone, and the loss was exactly 1%. Partly no on selection: the setup went against the broader market trend.
+- **Lessons learned:**
+  1. **Don't buy dips in small coins while BTC and ETH are in a 1h downtrend** (below their 20 EMA with negative MACD). The altcoin's own support usually doesn't hold when the whole market is selling.
+  2. **Stop placement:** the 45¢ stop was inside VVV's normal hourly noise (50¢–$1.00). Put the stop where the idea is proven wrong (below support plus a noise buffer), then shrink the position to keep the risk at about $2.50. Example: a stop at $28.00 means about 1.4 VVV instead of 3.37.
+  3. A check made in the middle of a forming 1-minute candle can miss a stop being hit seconds later. Check fills and stops only on completed candles, and re-verify at the next scan.
+  4. Conditional setups noted on Fridays must be logged as full conditional paper orders (entry, stop, targets, size), so weekend price action actually tests them.
+- **Improvements for next session:**
+  1. **Market filter:** a long setup on an altcoin is at most WEAK while BTC is below its 1h 20 EMA with negative MACD.
+  2. **Size from the stop:** use stop distance plus about 1% for fees to set the position size, never the other way round.
+  3. **Still waiting for the user's choice:** the daily loss limit (1 or 2 losses), and whether to allow breakout entries.
+
+---
+
 ### 2026-12-18 (Fri) — Paper trading day 3
 
 - **Account value (start → end):** $250.00 → $250.00 (no fills). Real Coinbase balance: $0 (nothing deposited, as planned). Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.

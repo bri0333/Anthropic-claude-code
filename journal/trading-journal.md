@@ -32,6 +32,36 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 
 <!-- New entries go below this line, newest first. -->
 
+### 2026-12-22 (Tue) — Paper trading day 5
+
+- **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance: $0 in both USD and USDC. Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.
+- **Market conditions:** A choppy, drifting day that turned into a late breakout.
+  - Overnight BTC traded between $44,425 and $45,866.
+  - The morning opening pop to $45,615 faded to $44,888 by 11 AM. ETH and the alts kept leaking lower (ETH $1,460, VVV $28.19, AERO $0.3714).
+  - Buyers held support around midday: VVV made a double bottom with Monday's $28.10, and AERO held above its $0.367 weekend breakout.
+  - **1:00–2:00 PM MT: BTC broke out.** It went from $45,388 to $47,001 in one hour on 2,196 BTC, about 4–5× normal hourly volume, clearing the $45,900 range top.
+  - Close of review: BTC $47,252 (+5.3% in 24h), ETH $1,528.35 (+3.6%), SOL $59.96 (+4.8%), HYPE $68.10 (+4.9%, at its range top), VVV $30.26 (+2.2%), XRP $0.7708 (+2.9%), AERO $0.3811 (−1.3%), ENA $0.1198, ONDO $0.1557.
+  - No news is available from Coinbase, so the cause of the breakout is unknown.
+- **Opportunities identified:** 4, all NO TRADE.
+  - BTC range trade (7 AM): under 1:1 after fees.
+  - AERO retest of $0.367–$0.374 (9 AM / 11 AM): about 1.2:1 after fees, with the 1h trend down. AERO did dip to $0.3714–$0.3727, then bounced to $0.381, which is short of the $0.3925 target. Not logged, so no fill.
+  - VVV dip (1 PM): 0.9–1.47:1, under the minimum.
+  - BTC breakout above $45,900: breakout entries aren't allowed yet (the user hasn't decided).
+- **Best potential setup:** the BTC range breakout at 1–2 PM. A confirmed hourly close above $45,900 on about 5× volume is the "breakout with volume confirmation" in CLAUDE.md section 4. It came right after the 1 PM scan and isn't allowed under the current pullback-only rule.
+- **Setups that should have been avoided:** buying the 7:30 AM opening pop (it faded about $700), and buying AERO into heavy selling at 11 AM.
+- **Trades taken:** none.
+- **Did I follow my rules?** Yes. 1.5:1 after-fee minimum, the market filter, no chasing, no revenge trade after Monday's loss, and price merely visiting a discussed zone was not counted as a fill.
+- **Lessons learned:**
+  1. In a range, the 1% round-trip fee kills most trades. BTC's 3% range gave under 1:1. Small accounts need trending moves, not ranges.
+  2. Ranges often end with a sudden, high-volume break. The day's best move came in a single hour, and a pullback-only method can't catch a breakout like that until there's a retest.
+  3. The midday double bottom on VVV and AERO holding its breakout were early signs that the selling was drying up, about an hour before BTC broke out.
+- **Improvements for next session (Wed 12-23):**
+  1. At 7 AM, check whether BTC holds above $45,900 (old resistance, now possible support). A retest of about $45,900–$46,200 that holds would be a *pullback* entry, which is allowed.
+  2. If BTC holds above its 1h 20 EMA, the market filter turns positive and alt pullback setups (VVV, HYPE, SOL) become eligible.
+  3. Still waiting for the user's choice: the daily loss limit, and whether to allow breakout entries.
+
+---
+
 ### 2026-12-21 (Mon) — Paper trading day 4
 
 - **Account value (start → end):** $250.00 → **$247.50** (−$2.50, −1.0%). Real Coinbase balance: $0 in both USD and USDC (nothing deposited). Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.

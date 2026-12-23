@@ -32,6 +32,42 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 
 <!-- New entries go below this line, newest first. -->
 
+### 2026-12-23 (Wed) — Paper trading day 6
+
+- **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance: $0 in both USD and USDC. Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.
+- **Market conditions:** Tuesday's breakout held, and the smaller coins led.
+  - After Tuesday's 2 PM review, BTC spiked to $49,500 (about 3 PM MT) and was sold back to about $47,000. It then moved sideways overnight between $46,635 and $47,545.
+  - At the 7:30 AM stock open BTC dropped to $46,073. That retest **held above the $45,900 breakout level**, and the 8 AM hourly candle closed at $46,616.
+  - From late morning the smaller coins led:
+    - ENA +10.9% at its peak, spiking to $0.1340 at 11:15 AM on about 1M volume in 15 minutes, then fading to $0.126.
+    - VVV went from $29.57 to $31.53, through $30.30 and $31.25.
+    - HYPE poked above its $68.30 range top, then slipped back to $67.92.
+  - Close of review: BTC $46,986, ETH $1,517.98 (back above $1,510), VVV $31.53, HYPE $67.92, ENA $0.1260, SOL $59.02, XRP $0.7715, ZEC $721.33, AERO $0.3801. (24h % figures are now measured against Tuesday's post-breakout spike, so several show small negatives.)
+  - ZEC: Tuesday afternoon spike from $596 to $844 (+42%), with no news available. It broke below its $700 floor at 8:30 AM, then recovered to about $721.
+  - No news is available from Coinbase.
+- **Opportunities identified:** 7. 2 WEAK, 5 NO TRADE.
+  - BTC retest (7 / 9 AM): 0.6–0.7:1 after fees.
+  - ZEC $705–$710 dip (7 AM): WEAK, about 1.3:1, post-pump. It broke its floor at 8:30, so skipping it was right.
+  - SOL dip (9 AM): 0.5:1.
+  - VVV dip (9 / 11 AM): under 1.1:1.
+  - ENA (11 AM): WEAK, no definable target.
+  - ENA dip (1 PM): 1.25:1 shallow (the zone traded, and ENA is now about $0.126, so it would be about −1% open). The deeper 1.66:1 version had no real support, so it was labeled WEAK.
+  - HYPE (1 PM): breakout only.
+- **Best potential setup:** the BTC retest of $45,900 at the open. Textbook "old resistance becomes support," and it held. But BTC's nearest target was only about 3% away, so after the 1% round-trip fee it couldn't pay 1.5:1.
+- **Setups that should have been avoided:** ZEC after its 42% no-news pump. Any entry in the first 15 minutes after the stock open (BTC whipsawed $46,073 to $46,868 and back).
+- **Trades taken:** none.
+- **Did I follow my rules?** Yes: the 1.5:1 after-fee minimum, the market filter, no chasing, and no invented support levels to make the math pass.
+- **Lessons learned:**
+  1. **The 1% round-trip fee is the main thing stopping trades on this account.** Over 2 days and 11 candidates, the ratio failed mostly because the nearest resistance was only 1.5–3% away. A limit-order trade needs about a 3–4% move to target to be worth it.
+  2. The pullback-only method is safe but rarely trades. In 6 days: 4 orders, 1 fill (a loss), 0 wins. Most of the market's big moves (12-17 rebound, weekend rally, 12-22 breakout, 12-23 alt rally) came as breakouts with no clean pullback.
+  3. The "skip it" calls on high-risk ideas keep being validated: ZEC broke its floor, and the 12-21 Monday re-entry would have been a revenge trade.
+- **Improvements for next session (Thu 12-24):**
+  1. Christmas Eve. US stock markets usually close early around holidays and volume tends to be thin, which means wider swings and less reliable signals. Expect fewer setups and be extra strict.
+  2. Overnight, watch whether ENA holds $0.1250–$0.127 and HYPE holds $68.30.
+  3. Still waiting for the user's decisions: the daily loss limit, and breakout entries. Also worth considering: since fees dominate, focus on coins whose nearest resistance is at least 3–4% above a sensible entry.
+
+---
+
 ### 2026-12-22 (Tue) — Paper trading day 5
 
 - **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance: $0 in both USD and USDC. Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.

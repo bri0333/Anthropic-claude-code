@@ -32,6 +32,59 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 
 <!-- New entries go below this line, newest first. -->
 
+### 2026-12-24 (Thu, Christmas Eve) — Paper trading day 7
+
+- **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance and fee tier were not rechecked today. The 12-23 check showed $0, and the Intro tier (maker 0.5%, taker 0.9%).
+- **Market conditions:** an overnight rally, a breakout attempt at the open, then a full reversal.
+  - **Overnight:** a broad rally. BTC went from about $47,000 to $48,260 by 4:45 AM, with RSI 72, above all its averages. VVV +13.6% (RSI 82, very stretched), ENA +10.9%, the rest of the alts +2–5%.
+  - **7:30 AM stock open:** BTC dipped to $48,107. Then it surged to $49,873 by 8:15 on 730–1,030 BTC per 15 minutes, about 5× the morning's volume.
+    - ETH spiked to $1,602.44, above its $1,588.60 weekend high, then fell back.
+  - **8:00 AM–10:45 AM:** BTC tested the $49,500–$49,926 area four times, just under $50,000, and **never got an hourly close above $49,926**.
+  - **10:45 AM–12:30 PM:** BTC gave back the whole surge, to a low of $48,202. The 1h MACD crossed below its signal line. Altcoins lost most of their gains: ENA went from +10.9% to about flat, VVV from +13.6% to +6%.
+  - **Close of review (2:07 PM):**
+
+    | Coin | Price | 24h |
+    |---|---|---|
+    | BTC | $48,456 | +3.1%, holding its 1h 20 EMA (about $48,300) |
+    | ETH | $1,542.86 | |
+    | VVV | $33.48 | |
+    | HYPE | $69.05 | |
+    | SOL | $60.14 | |
+    | XRP | $0.7968 | |
+    | ENA | $0.1281 | |
+    | AVAX | $5.896 | |
+    | ZEC | $755.91 | |
+
+  - Holiday volume was thin outside the open. No news is available from Coinbase.
+- **Opportunities identified:** 8. 1 WEAK, 7 NO TRADE.
+  - BTC dip to $47,450–$47,550 (4:45 / 7 AM): 1.2:1. The zone never traded.
+  - VVV dip to $32.55–$32.75: 0.95–1.3:1. The zone never traded.
+  - ETH (4:45 AM): resistance only 1.5% away.
+  - ENA (4:45 AM): at its high, so buying would have been chasing.
+  - 8:30 / 9 AM: BTC, ETH, XRP and AVAX were at resistance after the surge (chasing). BTC retest ideas were 0.3–0.9:1.
+  - ZEC (11 AM): still the no-news pump risk.
+  - **BTC 20 EMA pullback (1 PM): WEAK.** Entry $48,100–$48,400, stop $47,950, Target 1 $49,850: about 1.0:1 after fees. MACD had just turned down.
+- **Best potential setup:** the 1 PM BTC pullback to its 20 EMA and the $48,100–$48,400 pre-surge base. It was the right *kind* of trade (a dip to support in an uptrend). But the only verifiable target was today's $49,926 high, about 3% away, so after the 1% round-trip fee it paid only about 1:1. It's holding so far (BTC $48,456 at 2 PM). It never qualified, so it isn't counted as a missed win.
+- **Setups that should have been avoided:**
+  - Buying the 8:00–8:30 surge into $49,500, or ETH's spike above $1,588.60. Both reversed fully within hours.
+  - Buying VVV at RSI 82 overnight. It drifted from $34.53 to $33.09.
+- **Trades taken:** none.
+- **Did I follow my rules?** Yes:
+  - no chasing;
+  - no entries in the first 15 minutes after the stock open;
+  - the 1.5:1 after-fee minimum;
+  - no invented targets above $50,000.
+- **Lessons learned:**
+  1. **A high-volume push into a major level isn't a breakout until an hourly candle closes above it.** BTC poked $49,873–$49,926 four times and never closed above it. Without a breakout rule, waiting was right. With one, the "confirmed close" condition would have kept us out too.
+  2. **The fee problem showed up again.** BTC's daily ranges are about 3–4%, so a pullback entry rarely has 1.5:1 to the nearest high after a 1% round trip. Over 7 days the method has produced 4 orders and 1 fill. It's protecting capital, but it isn't producing practice trades.
+  3. **Holiday sessions:** the only real volume came at the 7:30 open, and the move fully reversed by midday. Thin markets exaggerate moves in both directions.
+- **Improvements for next session (Fri 12-25, Christmas Day):**
+  1. The weekday scans will still fire on Christmas. Expect very thin volume and few or no setups. Don't force anything.
+  2. Watch whether BTC holds its 20 EMA and $48,100. A close below opens up $47,450–$47,550. A daily close above $49,926 would be the first close above Tuesday's $49,500 high.
+  3. Still waiting for the user's decisions: the daily loss limit (1 or 2 losses), and breakout entries (buy the first retest after a confirmed hourly close above resistance). With 3 trading days left, the breakout decision matters most for getting any practice trades.
+
+---
+
 ### 2026-12-23 (Wed) — Paper trading day 6
 
 - **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance: $0 in both USD and USDC. Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.

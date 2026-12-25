@@ -32,6 +32,69 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 
 <!-- New entries go below this line, newest first. -->
 
+### 2026-12-25 (Fri, Christmas Day) — Paper trading day 8
+
+- **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance and fee tier not rechecked today; the last check (12-23) showed $0 and the Intro tier (maker 0.5%, taker 0.9%). US stock markets were closed.
+- **Market conditions:** an overnight breakout above $50,000 that failed, then a flat, very thin holiday range.
+  - **Overnight (12-24, after the 2 PM review):**
+    - BTC got its first hourly close above the $49,926 ceiling at 7 PM MT, at $50,040.
+    - It peaked at $50,681 at about 10 PM and made 5 hourly closes above $50,000.
+    - AERO broke out at about 4 PM MT, from $0.3926 to $0.4086 on 1.73M volume (about 5× normal), and peaked at $0.4322 at 10 PM.
+  - **Morning:** BTC fell to $49,383 at 6 AM, then broke that low at 8 AM, down to $49,090. That's **a failed breakout**: back below $49,926 and below its 1h 20 EMA, with MACD below its signal line, so the market filter was negative all day.
+  - **7:30 AM:** a volume burst in SUI (about 2.4× its 24h volume), DOGE (about 1.9×) and LINK (about 1.8×), with almost no price change. It turned into small declines by 8:30, so it was selling, not buying.
+  - **9 AM–2 PM:** BTC stayed pinned between $49,240 and $49,535. Hourly closes stayed just under $49,500 and its 20 EMA. Volume was 17–290 BTC per hour.
+  - **Close of review (2:07 PM):**
+
+    | Coin | Price |
+    |---|---|
+    | BTC | $49,404 |
+    | ETH | $1,573.51 |
+    | AERO | $0.4117 |
+    | XRP | $0.8121 |
+    | SOL | $60.86 |
+    | HYPE | $69.60 |
+    | SUI | $0.5804 |
+    | LINK | $7.834 |
+    | ENA | $0.1273 |
+    | VVV | $32.50 |
+    | ZEC | $803.57 |
+
+  - No news is available from Coinbase.
+- **Opportunities identified:** 8. 2 WEAK, 6 NO TRADE.
+  - BTC retest of $49,600–$49,800 (7 / 7:30 AM): WEAK, about 0.3:1. The overnight high was only 1.8% above.
+  - SUI / LINK volume burst (7:30): no direction.
+  - AERO at its high (7:30): chasing.
+  - BTC failed breakout (8:30 / 9 AM).
+  - SUI / LINK / ENA drifting lower (9 AM).
+  - ZEC: pump risk.
+  - **AERO pullback (9 AM / 11 AM): WEAK.** Entry $0.4000–$0.4020, stop $0.3920, Target 1 $0.4300: **about 1.7:1 after fees**. Size if it had qualified: about $72. It was capped at WEAK only by the negative BTC filter.
+  - AERO bounce (1 PM): about 0.9:1 from $0.4077. That would have been chasing.
+- **Best potential setup:** the AERO pullback to its breakout base. It was the first idea in days to pass the 1.5:1 after-fee test.
+  - AERO's lows were $0.40249 and $0.40266, within about 0.1% of the zone, but **the zone never traded**. Then it bounced to $0.4117.
+  - It was never logged, so there's no fill. And the zone wasn't touched anyway.
+- **Setups that should have been avoided:**
+  - Buying BTC above $50,000 overnight, or on the first retest of $49,926. It failed by 8 AM.
+  - Treating the SUI / DOGE / LINK volume burst as a buy signal.
+- **Trades taken:** none.
+- **Did I follow my rules?** Yes:
+  - the market filter capped AERO at WEAK;
+  - no chasing the AERO bounce;
+  - no counting a visit to an unlogged zone as a fill;
+  - no meme coins (DOGE).
+- **Lessons learned:**
+  1. **A confirmed hourly close above resistance is not enough by itself.** BTC made 5 hourly closes above $50,000 and still failed within about 10 hours. If a breakout rule is added, it needs a stop just below the breakout level, and on holiday or thin-volume days it may be better skipped.
+  2. **The AERO level was right**: support held within about 0.1% of the planned zone. Real support levels plus limit orders do work for picking the spot. The trade-off is that a zone set exactly at support can be missed by a hair.
+  3. **Holiday sessions (12-24, 12-25):** almost all the volume came in short bursts, and the moves mostly reversed. 2 days, 16 candidates, 0 qualifying trades.
+- **Improvements for next session (Mon 12-28; the scans run on weekdays only, so none on the weekend):**
+  1. Crypto trades all weekend, so Monday's 7 AM scan should first review what happened Saturday and Sunday.
+  2. Levels to watch:
+     - BTC: $49,926 / $50,681 above; $49,090 and then $48,100 below.
+     - AERO: $0.400 floor and $0.4322 high.
+  3. Only 2 paper days remain (12-28 and 12-29). The 12-29 summary will have to note that the method produced 4 orders and 1 fill (−$2.50) over 10 days. That's too few trades to judge the method by results. The real evidence is the rule adherence and the fee math.
+  4. Still waiting for the user's decisions: the daily loss limit, and breakout entries.
+
+---
+
 ### 2026-12-24 (Thu, Christmas Eve) — Paper trading day 7
 
 - **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance and fee tier were not rechecked today. The 12-23 check showed $0, and the Intro tier (maker 0.5%, taker 0.9%).

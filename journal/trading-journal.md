@@ -32,6 +32,79 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 
 <!-- New entries go below this line, newest first. -->
 
+### 2026-12-28 (Mon) — Paper trading day 9
+
+- **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance rechecked: $0 in both USD and USDC. Fee tier rechecked: Intro, maker 0.5% / taker 0.9%. The next tier needs $10,000 of 30-day spot volume.
+- **Market conditions:** the weekend's third failed run at $50,000, a broad altcoin sell-off, and one standout coin (VVV).
+  - **Weekend (crypto trades 24/7):**
+    - Christmas evening: BTC briefly back to $50,240, then down to $48,620.
+    - Saturday: a quiet range, $49,100–$49,700.
+    - Sunday morning to 1 PM MT: up to **$50,352**, the third rejection at $50,000–$50,350 since 12-24.
+    - Sunday 5–7 PM MT: sold to $48,475 on 1,128–1,639 BTC per hour, then a low of **$47,646** at 10 PM MT.
+  - **Monday:** BTC was capped at $48,900–$48,914 twice (6 AM and 8 AM). It traded between $48,170 and $48,900 all day and never closed an hour above about $48,900. It stayed below its 1h 50 SMA (about $49,190) and around or under its 20 EMA, so the **market filter was negative all day**.
+  - **Altcoins:** mostly −4% to −8% over 24h. AERO broke its $0.400 base (low $0.38556). ENA and ONDO were each down about 7%.
+  - **VVV went the other way: +11.5%.**
+    - It broke its 4-day range top (about $33.5–$33.8) at the open.
+    - It broke its 12-24 high of $34.53 in the 10 AM hour on 51K volume.
+    - It **retested $34.47 in the 11 AM hour and held**.
+    - It ran to $37.00 at 12 PM on 62K volume, peaked at $37.53, and was $36.28 at 2 PM.
+  - **Close of review (2:07 PM):**
+
+    | Coin | Price |
+    |---|---|
+    | BTC | $48,689 (−2.0%) |
+    | ETH | $1,558.15 |
+    | VVV | $36.28 |
+    | AERO | $0.3889 |
+    | XRP | $0.7648 |
+    | SOL | $59.36 |
+    | HYPE | $68.13 |
+    | ENA | $0.1218 |
+    | SUI | $0.5442 |
+    | LINK | $7.454 |
+    | TAO | $175.83 |
+    | ONDO | $0.1462 |
+
+  - No news is available from Coinbase.
+- **Opportunities identified:** 9. 4 WEAK, 5 NO TRADE.
+  - BTC (7 AM / 9 AM): below its averages after a failed breakout.
+  - AERO (7 AM): invalidated by the loss of $0.400.
+  - VVV relative strength (7 AM): no pullback level yet.
+  - Unusual-activity scan (7:30): nothing beyond VVV.
+  - **VVV pullback to $33.20–$33.50 (8:30 / 9 AM): WEAK**, about 0.5:1. That zone traded at 9 AM (low $33.32). Price then went to $35.58, through the $34.45 target.
+  - **VVV after the new high (11 AM): WEAK**, no verifiable target above $35.58.
+  - **VVV retest of $34.40–$34.60 (sketched at 11 AM): WEAK.** It traded ($34.47) and hit $35.58, about +1.8% after fees.
+  - VVV at $36.76 (1 PM): chasing. The pullback idea to $35.15–$35.50 was about 0.8:1, so WEAK.
+- **Best potential setup:** the VVV retest of its old high at about $34.50. It was the textbook pattern: break the high, come back to test it, hold, and go. It would have paid about +1.8% after fees. That's a small gain, but a real one. It was WEAK for two reasons: the BTC filter was negative, and the planned reward to risk was under 1:1.
+- **Missed-outcome check (WEAK ideas, never logged; recorded for honesty, not counted in results):**
+  - **12-25 AERO** (about 1.7:1, filter-capped): its zone traded on Sunday evening (12-27, low $0.39949), then hit the $0.3920 stop (low $0.38632, then $0.38556), with no target touched first. **It would have lost about $2.50, and the filter avoided that.**
+  - **12-28 VVV retest:** it would have gained about +1.8% after fees (about $1.30–$1.80 depending on size). **The filter cost that.**
+  - Net from the filter over the two cases: it saved about $2.50 and missed about $1.50.
+- **Setups that should have been avoided:**
+  - Buying BTC on Sunday's run to $50,352, the third failure at that level.
+  - Buying AERO or other altcoins "on the dip" while BTC was falling. They kept falling.
+  - Buying VVV at $36.76–$37.00 after a 7% two-hour run. It's already off to $36.28.
+- **Trades taken:** none.
+- **Did I follow my rules?** Yes:
+  - the market filter;
+  - no breakout entries (none are authorized);
+  - no invented targets above VVV's highs;
+  - no chasing;
+  - a correction posted at 7:30 for an unverified statement I made at 7:00.
+- **Lessons learned:**
+  1. **Relative strength stands out.** VVV rose while BTC and almost every other altcoin fell 2–8%, and it's the second time in a week (12-23 too). A coin that holds up in a weak market is often the one that leads when the market turns.
+  2. **The BTC filter cuts both ways:** it saved one loss (AERO) and cost one small win (VVV). Two cases are too few to judge. Keep it for now, and track every filtered idea's outcome.
+  3. **Verify before claiming.** At 7:00 I stated AERO had hit its stop without checking the candles. It turned out to be true, but I hadn't verified it. Rule: check the candles first, and say "unverified" if not.
+  4. **Fees again:** VVV's retest move was +2.8%. After the 1% round trip, only about 1.8% was left. On this account size and fee tier, moves under about 3% are barely worth taking.
+- **Improvements for next session (Tue 12-29, the last paper day):**
+  1. Run the scans, then write the **paper trading summary**: number of trades, wins and losses, net after fees, the biggest mistakes, rule adherence, and a fact-based look at whether to start real money.
+  2. Levels to watch:
+     - BTC: $48,900 ceiling; $48,170 and $47,646 floors.
+     - VVV: $37.00–$37.53 high; $35.50 and $34.50 supports.
+  3. The user's open decisions (daily loss limit, breakout entries) should be settled before any real-money trading.
+
+---
+
 ### 2026-12-25 (Fri, Christmas Day) — Paper trading day 8
 
 - **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance and fee tier not rechecked today; the last check (12-23) showed $0 and the Intro tier (maker 0.5%, taker 0.9%). US stock markets were closed.

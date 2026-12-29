@@ -14,6 +14,81 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 | 3 | 12-18 7:34 AM limit zone — **CANCELLED 12-18 8:34 AM, never filled** (VVV hit Target 1 zone: high $27.887 at 7:45 AM; lowest trade after order $27.03) | VVV-USD | Long | MODERATE | 26.20–26.35 | 25.60 | 27.65 (half) | 29.20 (half) | 65.00 | — | — | 0.00 | 0.00 | 250.00 |
 | 4 | 12-21 7:07 AM limit zone — **FILLED 8:31 AM MT at $29.40** (1-min low $29.3983). **STOPPED OUT 8:34 AM MT at $28.95** (1-min low $28.7076 in the 15:34 UTC minute; VVV then fell to $28.10 at 8:43 AM) | VVV-USD | Long | MODERATE | 29.40 (zone 29.25–29.40) | 28.95 | 31.00 (half) | 32.50 (half) | 99.08 (3.37 VVV) | 12-21 8:34 AM | 28.95 (stop) | 0.98 | **−2.50** | **247.50** |
 
+## Paper trading summary (2026-12-16 → 2026-12-29)
+
+Written 2026-12-29 at the 2:00 PM MT review. All figures come from the trade log above and the daily entries below. Every price is a real Coinbase price.
+
+### Results
+
+| Measure | Result |
+|---|---|
+| Trading days scanned | 10 weekdays (12-16 to 12-18, 12-21 to 12-25, 12-28 and 12-29), about 60 scheduled scans |
+| Opportunities analyzed | 59 (0 STRONG, 4 MODERATE, the rest WEAK or NO TRADE) |
+| Paper orders logged | 4 (all MODERATE, all limit orders) |
+| Orders filled | 1 (#4 VVV). 3 were cancelled unfilled: #1 missed by 2.5¢; #2 and #3 ran to Target 1 before filling |
+| Wins / losses | **0 wins, 1 loss** |
+| Fees paid | $0.98 (on the one round trip) |
+| **Net result after fees** | **−$2.50 (−1.0%)** |
+| Final paper balance | **$247.50** |
+| Largest loss | −$2.50, exactly the planned 1% risk |
+| Real Coinbase account | $0 in USD and USDC (rechecked 12-29). Nothing was deposited and no real orders were placed |
+| Fee tier (rechecked 12-29) | Intro, maker 0.5% / taker 0.9%. The next tier needs $10,000 of 30-day spot volume |
+
+### Biggest mistakes
+
+1. **Order #4 (12-21) went against the market.** It was a VVV dip-buy logged as MODERATE while BTC and ETH were in 1-hour downtrends. I named the falling market as the main risk and logged it anyway. It filled and was stopped out 3 minutes later. **Fix adopted:** the market filter (an altcoin long is at most WEAK while BTC is below its 1h 20 EMA with negative MACD).
+2. **The stop on #4 was too tight.** 45¢ was inside VVV's normal hourly swing of 50¢–$1.00. **Fix:** put the stop below real support plus a noise buffer, then size the position from that distance.
+3. **Reporting errors by the assistant:**
+   - 12-21: called #4's stop "not hit" while the 1-minute candle was still forming. Corrected at the next scan.
+   - 12-28: stated AERO had hit its stop before checking the candles. Corrected at the next scan.
+   - **Fix:** check fills and stops only on completed candles, and verify before claiming anything.
+4. **Friday weekend ideas weren't logged** (12-18). Both VVV and ETH would have worked over the weekend, but they didn't count. **Fix:** log weekend ideas as full conditional paper orders.
+
+### Rule adherence
+
+- **Followed throughout:**
+  - planned risk about 1% per trade, with the one loss exactly $2.50;
+  - stop honored, no averaging down, no moving the stop;
+  - no revenge trade after the 12-21 loss;
+  - no chasing; meme and no-news pump coins skipped (ZEC, PEPE, MON, FARTCOIN, DOGE);
+  - fills recorded only at prices that really traded, at the worse end of the zone;
+  - no invented support or targets to make the 1.5:1 math pass;
+  - real fees used every time.
+- **Broken once:** trade selection on #4 (against the market trend), as described above.
+- **Never decided:** the daily loss limit (stop after 1 or 2 losses) and whether to allow breakout entries. Both are still open.
+
+### What the 2 weeks showed (facts)
+
+1. **One trade is too few to judge the method.** With 1 fill there's no evidence it makes money, and no evidence it loses money beyond that one planned loss. A typical minimum to say anything about a method is 20–30 completed trades.
+2. **Fees are the main obstacle at this size.**
+   - A limit-order round trip costs about 1% (market orders about 1.8%).
+   - Most nearest targets were 2–4% away, so fees took a quarter to half of the possible gain.
+   - That's the main reason 55 of 59 ideas failed the 1.5:1 after-fee test.
+   - On $250, the $10,000 volume needed for lower fees would mean trading the whole account about 40 times a month.
+3. **Most of the big moves came as breakouts, not pullbacks.** Examples: the 12-17 rebound, the 12-19/20 weekend rally, the 12-22 BTC breakout, the 12-28 VVV breakout. Pullback-only rules caught few of them. But breakouts also failed often: BTC was rejected at $50,000–$50,350 three times (12-24, 12-25, 12-27).
+4. **The market filter: 1 loss avoided (12-25 AERO, about −$2.50), 1 small win missed (12-28 VVV, about +1.8%).** Too few cases to judge.
+5. **The market over the period:** BTC went from about $45,000–$46,000 (12-16) to a $44,605 low (12-21), up to $50,681 (12-25), and back to about $48,000 (12-29). Daily ranges of 3–5% are normal for BTC, and 5–15% for small coins like VVV.
+
+### Real-money decision: facts to weigh (your decision)
+
+**Facts that support waiting:**
+- Only 1 completed trade, so there's no track record yet.
+- Two rule decisions are still open.
+- The fee drag at $250 is heavy.
+- The method traded rarely: 4 orders in 10 days.
+
+**Facts that support a small start:**
+- The risk rules worked as designed: the one loss was exactly 1%, with no emotional trades after it.
+- Real money adds things paper can't test: actual fills, slippage, and how a real loss feels.
+- At 1% risk, a $250 account loses about $2.50 per losing trade. Ten losses in a row would be about −$24 (−9.6%).
+
+**Options:**
+- **A. Extend paper trading** (for example 2–4 more weeks) after settling the loss limit and breakout rules, aiming for 20+ filled trades before deciding.
+- **B. Start real money small**, with the same 1% rule ($2.50 risk on $250). Every order would be shown to you with a Coinbase preview and placed only after your explicit approval.
+- **C. Change the timeframe:** swing trades held for days with farther targets (8–15%), so the 1% fee is a smaller share of each gain. Fewer, larger trades.
+
+Nothing will be deposited, bought or sold without your explicit authorization.
+
 ## Entry template
 
 ### YYYY-MM-DD
@@ -31,6 +106,45 @@ One entry per trading day, newest first. Filled in at the 2:00 PM MT end-of-day 
 ---
 
 <!-- New entries go below this line, newest first. -->
+
+### 2026-12-29 (Tue) — Paper trading day 10 (final day)
+
+- **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance rechecked: $0 in both USD and USDC. Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.
+- **Market conditions:** a slow BTC downtrend, a VVV run that stalled, a HYPE breakdown, and a ZEC pump.
+  - **BTC** made lower highs all day ($49,240 overnight, then $48,588 at the 7:30 open). It broke Monday's $48,170 floor at 8:15 AM and made a low of $47,676 at noon, just above Sunday's $47,646. It closed the review at $48,013 (−1.4%). The market filter was negative all day.
+  - **VVV** ran overnight to $38.94 (about +25% from Sunday's $31.10). It pulled back to $35.88–$35.95 and closed the review at $36.41 (+0.1% over 24h).
+  - **HYPE** broke down from its $67–$69 range to $64.39 (−5.6%) on about 2.5× volume.
+  - **ZEC** went above its 12-22 pump high of about $844, reaching $859.81 ($859.63 at 2 PM, +6.0%). No news is available.
+  - **Close of review (2:07 PM):**
+
+    | Coin | Price |
+    |---|---|
+    | ETH | $1,536.63 |
+    | SOL | $59.11 |
+    | XRP | $0.7481 |
+    | AERO | $0.3813 |
+    | ENA | $0.1173 |
+    | SUI | $0.546 |
+    | LINK | $7.391 |
+    | ONDO | $0.1455 |
+
+- **Opportunities identified:** 6. 3 WEAK, 3 NO TRADE.
+  - VVV at its high (7 AM): WEAK, no target above $38.94.
+  - VVV pullback to $36.60–$36.80 (8:30 / 9 AM): WEAK, about 0.8:1. The zone traded, then the idea was invalidated by a close at $36.40. No stop or target was hit.
+  - VVV at $36.20 (1 PM): WEAK. The math was about 2:1 to $38.94, but the BTC filter was negative and momentum had stalled.
+  - BTC (all day): falling trend.
+  - ZEC: no-news pump.
+  - HYPE: a breakdown, and a spot account can't short.
+- **Best potential setup:** none qualified. The 1 PM VVV idea had the best math (about 2:1) but was capped by the filter.
+- **Setups that should have been avoided:** buying the 7:30 BTC pop (it faded within the hour), and buying ZEC at its new high.
+- **Trades taken:** none.
+- **Did I follow my rules?** Yes: the market filter, no chasing, no pump coins, and no counting unlogged zones as fills.
+- **Lessons learned:**
+  1. A run of lower highs ($50,352 → $49,240 → $48,914 → $48,588) told the story of the market better than any single indicator. In that kind of market, waiting is a position.
+  2. Strong coins cool off too: VVV gave back about 7% from its high in one session.
+- **Paper trading summary:** see "Paper trading summary (2026-12-16 → 2026-12-29)" near the top of this journal.
+
+---
 
 ### 2026-12-28 (Mon) — Paper trading day 9
 

@@ -107,6 +107,20 @@ Nothing will be deposited, bought or sold without your explicit authorization.
 
 <!-- New entries go below this line, newest first. -->
 
+### 2026-12-30 (Wed) — After the paper period (observation only)
+
+The paper period ended 12-29, and the paper balance stays at $247.50. No paper orders were logged today while the user's choice of next step (A, B or C in the summary) is pending.
+
+- **Market:**
+  - **BTC** double-bottomed overnight at $47,640 (Sunday's low was $47,646). It made its first hourly close above the $48,900–$48,950 ceiling in the 7 AM hour ($49,073, high $49,191), then fell back below it at 8 AM ($48,834) and faded all day. It was $48,199 (+0.4%) at 2 PM, the fourth failed breakout near these levels in a week.
+  - **TAO** fell from $176 (12-28) to $149.97 (−13.8% over 24h) with no news available. **ZEC** kept pumping, to $956 (+11.4%; about +60% since 12-22).
+  - **AERO** reclaimed $0.400 at the open (high $0.4075), then lost it three times and was $0.3899 at 2 PM.
+  - **SUI** slipped to $0.5326 (−2.5%) on about 2× volume.
+- **Opportunities:** 6 looked at. 3 WEAK (BTC range bottom about 0.8:1, BTC double-bottom bounce under 1:1, AERO at $0.400), 3 NO TRADE (ZEC pump, TAO falling, BTC mid-range). None would have qualified under the rules.
+- **Observation:** waiting for a confirmed breakout (2 or more hourly closes above the level, not 1) would have avoided today's false move. That's another data point for the open breakout-entry decision.
+
+---
+
 ### 2026-12-29 (Tue) — Paper trading day 10 (final day)
 
 - **Account value (start → end):** $247.50 → $247.50 (no trades). Real Coinbase balance rechecked: $0 in both USD and USDC. Fee tier rechecked: Intro, maker 0.5% / taker 0.9%.

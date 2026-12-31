@@ -107,6 +107,26 @@ Nothing will be deposited, bought or sold without your explicit authorization.
 
 <!-- New entries go below this line, newest first. -->
 
+### 2026-12-31 (Thu) — After the paper period (observation only)
+
+The paper balance stays at $247.50. No paper orders were logged while the user's choice of next step (A, B or C) is pending.
+
+- **Market:**
+  - **BTC broke out on 12-30 starting at 3 PM MT.** It went $48,816 → $51,656 in 4 hours on about 6,600 BTC (roughly 5–6× normal volume), then held $50,600–$51,400 for 14 hours.
+  - **The breakout failed this morning.** After a test to $51,170 at 7:30, the 8 AM hour closed at $49,581 on 1,726 BTC, the heaviest hour of the day. BTC made a low of $48,800 and spent the afternoon in $48,950–$49,340. It was $49,204 at 2 PM (+2.1% over 24h).
+  - That's **the fourth rejection at $50,000–$51,650 in 8 days** (12-24, 12-25, 12-27, 12-31).
+  - **AERO** broke above its $0.432 high overnight (high about $0.4448). It failed the retest at 8 AM and was back at $0.3966 by 2 PM.
+  - **HYPE** was the day's relative-strength leader: it held its $69 breakout level through the BTC drop and was $71.02 at 2 PM (+10.2%).
+  - **ZEC** pump continued to $1,031 (about +65% since 12-22). Skipped.
+- **Opportunities:** 7 looked at. 4 WEAK (BTC retest about 0.6–0.9:1, AERO retest, HYPE at $69 twice, both under 1:1), 3 NO TRADE (ZEC pump, the BTC failed breakout, AERO after losing its retest). None would have qualified.
+- **Breakout-entry test (hypothetical, not logged):**
+  - Rule tested: buy after 2 hourly closes above $50,350 (12-30 evening), entry about $50,800–$51,000, stop about $49,700.
+  - The stop was hit on 12-31 (low $49,342 by the 9 AM scan). That's about −2.5% plus about 1% fees, or about −$2.50 at 1% risk.
+  - Together with 12-25 (5 hourly closes above $50,000, failed within about 10 hours), the breakout rule is now **0 for 2 at this level**.
+- **Lesson:** a level that has rejected price several times can fail again even after a strong, high-volume break. Two cases aren't proof, but so far the evidence doesn't support allowing breakout entries at this resistance.
+
+---
+
 ### 2026-12-30 (Wed) — After the paper period (observation only)
 
 The paper period ended 12-29, and the paper balance stays at $247.50. No paper orders were logged today while the user's choice of next step (A, B or C in the summary) is pending.

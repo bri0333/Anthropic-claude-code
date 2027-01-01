@@ -107,6 +107,23 @@ Nothing will be deposited, bought or sold without your explicit authorization.
 
 <!-- New entries go below this line, newest first. -->
 
+### 2027-01-01 (Fri, New Year's Day) — After the paper period (observation only)
+
+The paper balance stays at $247.50. No paper orders were logged while the user's choice of next step (A, B or C) is pending.
+
+- **Market:** a thin holiday session. BTC's 24h volume was 6.7K, the lowest in the 2+ weeks of scans.
+  - **BTC** dipped to $48,629 at the 7:30 open, just below the $48,950 floor. It recovered to about $49,000–$49,100 for most of the day, then slid to **$48,357 (−1.7%) by 2 PM**. It's still below the $50,000 line lost on 12-31.
+  - **VVV** was the day's leader. It broke its 12-29 high of $38.94 in the 9 AM hour (high $39.98, on 71K VVV, about 2–3× normal), made two hourly closes above it, then faded back to **$37.62 (+7.7%) by 2 PM**. That's below the level again, so the breakout is failing.
+  - **HYPE** made new highs at about $73.40, then eased to $72.19. **ENA** reached +8.6% and was $0.1283 (+5.4%) at 2 PM.
+  - **ZEC** cooled (−1.8%, $1,012).
+- **Opportunities:** 6 looked at. 4 WEAK (VVV at its high, VVV retest at $38.00–$38.40 about 1.1:1, HYPE and ENA extended), 2 NO TRADE (BTC on thin volume, BTC at its floor). None would have qualified.
+- **Outcome check:** the WEAK VVV retest zone ($38.00–$38.40) traded at 11 AM. By 2 PM neither its stop ($37.40; low $37.585) nor its target ($39.98) had been hit, and price was at $37.62, below the entry. This was another breakout above a prior high that reversed within hours.
+- **Lessons:**
+  - Holiday volume is thin, and breakouts on thin volume faded again.
+  - Across 12-25, 12-31 and 01-01, breakouts that showed 2 or more hourly closes above resistance have reversed each time.
+
+---
+
 ### 2026-12-31 (Thu) — After the paper period (observation only)
 
 The paper balance stays at $247.50. No paper orders were logged while the user's choice of next step (A, B or C) is pending.
